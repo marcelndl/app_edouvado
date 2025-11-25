@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181322357831",
+    "project_id": "edoavado-c9c3f",
+    "storage_bucket": "edoavado-c9c3f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181322357831:android:53e8fc5154c19261472562",
+        "android_client_info": {
+          "package_name": "com.example.edouavodo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEYn8n36HW76dGBga3BCwIKX-GSYsXrcA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
